@@ -1,5 +1,6 @@
 ---
-
+import "7.css/dist/7.scoped.css";
+import "../../src/styles/globals.css";
 ---
 
 <html lang="en">
@@ -9,9 +10,28 @@
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
+		<script type="module" src="/src/scripts/main.js"></script>
 		<title>Astro</title>
 	</head>
 	<body>
 		<h1>Astro</h1>
+		<div class="win7">
+			<div id="mydiv" class="background">
+				<div class="window glass active">
+					<div id="mydivheader" class="title-bar">
+						<div class="title-bar-text">A glass window frame</div>
+						<div class="title-bar-controls">
+							<button aria-label="Help"></button>
+							<button aria-label="Minimize"></button>
+							<button aria-label="Maximize"></button>
+							<button aria-label="Close"></button>
+						</div>
+					</div>
+					<div class="window-body has-space">
+						<p>The background behind is blurred.</p>
+					</div>
+				</div>
+			</div>
+		</div>
 	</body>
 </html>

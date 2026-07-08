@@ -1,0 +1,10 @@
+#mydiv {
+    position: absolute;
+    width: 60%;
+}
+
+body {
+    background-image: url('windowsNoLogo.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
